@@ -1,0 +1,207 @@
+{
+  "_nota": "Catálogo editable. 'estado' debe reflejar el estado VERIFICADO de cada app. Valores: por_confirmar | piloto | en_desarrollo | disponible | relacionado. 'disponible' solo con URL de demo/alta comprobada.",
+  "familias": [
+    { "id": "gestion", "nombre": "Gestión" },
+    { "id": "ventas", "nombre": "Ventas" },
+    { "id": "legal", "nombre": "Legal" },
+    { "id": "inmuebles", "nombre": "Inmuebles" },
+    { "id": "agro", "nombre": "Agro" },
+    { "id": "salud", "nombre": "Salud" }
+  ],
+  "productos": [
+    {
+      "id": "checklite",
+      "nombre": "CheckLite",
+      "familia": "gestion",
+      "orden": 1,
+      "acento": "#1f9d55",
+      "titular": "Tu negocio, más claro.",
+      "resumen": "Gastos, cobros e información ordenada desde el móvil.",
+      "para": "PyME y profesionales que trabajan desde el celular: dueños, administradores, compradores, cobradores y contadores.",
+      "problema": "Los comprobantes se pierden, los cobros se olvidan y el contador recibe la información tarde y desordenada.",
+      "beneficios": [
+        "Captura de comprobantes y organización de gastos.",
+        "Seguimiento de lo que te deben y de lo que ya cobraste.",
+        "Roles para dueño, administración, compras, cobranza y contador.",
+        "Información a la mano para tu contador."
+      ],
+      "modulos": [
+        { "nombre": "GastoCheck", "texto": "Gastos y comprobantes." },
+        { "nombre": "CobraCheck", "texto": "Seguimiento de cobranza." },
+        { "nombre": "ContaCheck", "texto": "Información ordenada para el contador (versión base)." }
+      ],
+      "limites": "No sustituye la revisión de tu contador. Las funciones pueden variar según la versión.",
+      "estado": "por_confirmar",
+      "cta": "Solicitar información"
+    },
+    {
+      "id": "check-suite",
+      "nombre": "Check Suite",
+      "familia": "gestion",
+      "orden": 2,
+      "acento": "#2563eb",
+      "titular": "Control que conecta áreas.",
+      "resumen": "Administración, finanzas y operación en una misma experiencia.",
+      "para": "Empresas que necesitan controlar la administración, el dinero, la operación y sus obligaciones en un solo lugar.",
+      "problema": "Cada área lleva su propia hoja de cálculo y nadie tiene la foto completa del negocio a tiempo.",
+      "beneficios": [
+        "El dinero que sale: gastos, viáticos, anticipos y aprobaciones.",
+        "El dinero por cobrar: cobranza y documentos.",
+        "Información para decidir: bancos, flujo y contabilidad.",
+        "La operación del equipo: inventario, costos, personal y campo."
+      ],
+      "bloques": [
+        { "nombre": "Gasto y comprobantes", "texto": "GastoCheck, viáticos, anticipos, permisos y flujos de aprobación." },
+        { "nombre": "Cobranza y documentos", "texto": "CobraCheck y FacturaCheck. El timbrado depende de proveedores autorizados." },
+        { "nombre": "Finanzas y contabilidad", "texto": "BancoCheck, FlujoCheck, ContaCheck, tesorería, pólizas y reportes." },
+        { "nombre": "Operación y personal", "texto": "Inventario, costos, NomiCheck, FieldCheck y FleetCheck. Disponibilidad por módulo." },
+        { "nombre": "Asistencia inteligente", "texto": "Asistente que guía, explica y apoya la revisión, con trazabilidad." }
+      ],
+      "limites": "Los módulos se habilitan por etapas; confirma con nosotros cuáles están disponibles para tu caso.",
+      "estado": "por_confirmar",
+      "cta": "Solicitar demostración"
+    },
+    {
+      "id": "muca-crm",
+      "nombre": "MUCA CRM",
+      "familia": "ventas",
+      "orden": 3,
+      "acento": "#0f9f96",
+      "titular": "Que ningún contacto se pierda.",
+      "resumen": "Captación y seguimiento comercial con supervisión.",
+      "para": "Negocios que reciben prospectos por anuncios, formularios y mensajería.",
+      "problema": "Llegan mensajes y formularios, alguien contesta una vez y después nadie le da seguimiento al cliente.",
+      "beneficios": [
+        "Recibe y ordena los prospectos que llegan por WhatsApp y formularios de anuncios.",
+        "Etapas de venta claras para cada prospecto.",
+        "Siguiente paso y recordatorio de seguimiento para cada contacto.",
+        "Respuestas comerciales asistidas, siempre bajo las reglas del negocio."
+      ],
+      "comoFunciona": [
+        "El negocio autoriza la conexión de su propio número de WhatsApp Business y su página de Facebook.",
+        "Los mensajes y formularios de sus anuncios llegan al CRM.",
+        "El CRM ordena, contesta según las reglas del negocio y programa el seguimiento.",
+        "El negocio puede desconectar sus cuentas y pedir el borrado de sus datos cuando quiera."
+      ],
+      "limites": "Hoy MUCA CRM opera para los negocios del portafolio MUCA y relacionados; la oferta a otros negocios se abre por demostración controlada. Cada empresa mantiene sus datos separados.",
+      "estado": "piloto",
+      "cta": "Solicitar demostración controlada"
+    },
+    {
+      "id": "muca-legal",
+      "nombre": "MUCA Legal",
+      "familia": "legal",
+      "orden": 4,
+      "acento": "#b08a52",
+      "acentoFondo": "#0b1f3b",
+      "titular": "Más orden para cada asunto.",
+      "resumen": "Expedientes, documentos y plazos con trazabilidad.",
+      "para": "Abogados independientes, despachos, jurídicos corporativos y personas que administran asuntos propios.",
+      "problema": "Expedientes en carpetas distintas, plazos en la agenda de cada quien y documentos difíciles de encontrar.",
+      "beneficios": [
+        "Expedientes con documentos, materias y jurisdicciones.",
+        "Tareas, plazos y agenda por asunto.",
+        "Registro de horas y gastos.",
+        "Búsqueda de información con fuentes, separando hechos, sugerencias y puntos por verificar."
+      ],
+      "limites": "No garantiza plazos ni resultados y no sustituye al abogado. Las funciones críticas requieren revisión humana.",
+      "estado": "piloto",
+      "cta": "Solicitar piloto"
+    },
+    {
+      "id": "muca-property",
+      "nombre": "MUCA Property",
+      "familia": "inmuebles",
+      "orden": 5,
+      "acento": "#0f6b5b",
+      "acentoFondo": "#0b1f2a",
+      "titular": "Decisiones para tu patrimonio.",
+      "resumen": "Activos, contratos, obligaciones y análisis.",
+      "para": "Propietarios, administradores de inmuebles, inversionistas y equipos de operación inmobiliaria.",
+      "problema": "Contratos, rentas, gastos y mantenimiento regados en hojas y mensajes, sin saber qué inmueble realmente rinde.",
+      "beneficios": [
+        "Registro de inmuebles, arrendatarios y contratos.",
+        "Rentas, obligaciones, cobros y gastos por inmueble.",
+        "Mantenimiento y seguimiento de pendientes.",
+        "Rendimiento y trazabilidad de decisiones."
+      ],
+      "limites": "No promete conciliación ni cobros automatizados ni rendimientos garantizados.",
+      "estado": "piloto",
+      "cta": "Solicitar acceso al piloto"
+    },
+    {
+      "id": "muca-agro",
+      "nombre": "MUCA Agro",
+      "familia": "agro",
+      "orden": 6,
+      "acento": "#2e7d32",
+      "acentoFondo": "#0f5132",
+      "titular": "Cada labor tiene contexto.",
+      "resumen": "Costos, insumos, aplicaciones y evidencia de campo.",
+      "para": "Productores, técnicos, agrónomos y empresas agrícolas.",
+      "problema": "No se sabe cuánto costó realmente cada lote ni qué se aplicó, cuándo y con qué resultado.",
+      "beneficios": [
+        "Costos por lote, cultivo y ciclo.",
+        "Inventario de insumos y registro de aplicaciones.",
+        "Evidencia de campo con ubicación.",
+        "Trazabilidad y rentabilidad por ciclo."
+      ],
+      "relacion": "Para evidencia de aspersión y equipos de aplicación existen herramientas y equipos de la línea Statika (SpraySense/FoliarSense y STATIX), que se ofrecen por su propio canal.",
+      "limites": "No sustituye la recomendación de un agrónomo. La disponibilidad por cultivo y la operación sin conexión se confirman en el piloto.",
+      "estado": "piloto",
+      "cta": "Solicitar piloto de campo"
+    },
+    {
+      "id": "muca-health",
+      "nombre": "MUCA Health",
+      "familia": "salud",
+      "orden": 7,
+      "acento": "#3b6fd8",
+      "titular": "Tu historial en contexto.",
+      "resumen": "Información clínica organizada para la atención.",
+      "para": "Personas que quieren organizar su información de salud y profesionales que las atienden.",
+      "problema": "Estudios, recetas y consultas quedan dispersos, y en cada cita hay que reconstruir la historia desde cero.",
+      "beneficios": [
+        "Expediente centrado en la persona, a lo largo del tiempo.",
+        "Documentos, estudios, medicamentos y agenda en un mismo lugar.",
+        "Acceso para profesionales solo con consentimiento.",
+        "Preparación de consultas."
+      ],
+      "limites": "Ayuda a organizar información y facilitar la conversación con tu médico. No diagnostica ni sustituye la atención profesional. Las líneas para consultorios, laboratorios, imagenología y hospitales están en planificación.",
+      "estado": "en_desarrollo",
+      "cta": "Registrarme para el piloto"
+    },
+    {
+      "id": "statika-erp",
+      "nombre": "STATIKA ERP",
+      "familia": "gestion",
+      "orden": 8,
+      "acento": "#475569",
+      "titular": "Visión integral del negocio.",
+      "resumen": "Procesos y datos de operación empresarial.",
+      "para": "Empresas que buscan una gestión operativa integral.",
+      "problema": "Procesos que dependen de personas y de archivos sueltos, sin trazabilidad de punta a punta.",
+      "beneficios": [
+        "Procesos de la operación en un solo sistema.",
+        "Información y trazabilidad de la organización."
+      ],
+      "limites": "Nació para la operación de Statika Electronics. Su oferta a otras empresas depende de validar que funcione igual fuera de Statika.",
+      "estado": "relacionado",
+      "cta": "Solicitar información"
+    }
+  ],
+  "complementarias": [
+    {
+      "id": "statika-intelligence",
+      "nombre": "Statika Intelligence",
+      "resumen": "Vinculación de equipos Statika/STATIX por número de serie, consulta de información y servicios asociados.",
+      "url": "https://statikaelectronics.com.mx"
+    },
+    {
+      "id": "spraysense",
+      "nombre": "SpraySense / FoliarSense",
+      "resumen": "Lectura de tarjetas hidrosensibles para medir cobertura de aspersión y generar evidencia comparativa.",
+      "url": "https://statikaelectronics.com.mx"
+    }
+  ]
+}
